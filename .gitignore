@@ -49,13 +49,14 @@ Thumbs.db
 *.swp
 *.swo
 
-# Data – raw images are large; track with DVC or Git LFS
-dataset/train/images/*.jpg
-dataset/train/images/*.png
-dataset/valid/images/*.jpg
-dataset/valid/images/*.png
-dataset/test/images/*.jpg
-dataset/test/images/*.png
+# Data – raw images are large; track with DVC or Git LFS if they get too big.
+# Commented out so the 240 images are committed to GitHub for direct Google Colab training:
+# dataset/train/images/*.jpg
+# dataset/train/images/*.png
+# dataset/valid/images/*.jpg
+# dataset/valid/images/*.png
+# dataset/test/images/*.jpg
+# dataset/test/images/*.png
 
 # But DO track label files and data.yaml
 !dataset/**/*.txt
