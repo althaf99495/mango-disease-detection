@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model weights (large binary files – track with Git LFS if needed)
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.engine
+models/*.pt
+models/*.onnx
+
+# Training runs (generated outputs)
+runs/
+
+# Uploaded images / test outputs
+output/
+uploads/
+
+# Logs
+*.log
+train.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data – raw images are large; track with DVC or Git LFS
+dataset/train/images/*.jpg
+dataset/train/images/*.png
+dataset/valid/images/*.jpg
+dataset/valid/images/*.png
+dataset/test/images/*.jpg
+dataset/test/images/*.png
+
+# But DO track label files and data.yaml
+!dataset/**/*.txt
+!dataset/**/data.yaml
+dataset/.data.runtime.yaml

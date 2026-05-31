@@ -1,0 +1,39 @@
+# data.yaml
+# ---------
+# YOLO dataset configuration for Mango Leaf Disease Detection.
+# This file tells the YOLO trainer where to find images and what classes exist.
+#
+# DIRECTORY LAYOUT EXPECTED:
+#   dataset/
+#   ├── train/
+#   │   ├── images/   ← training images (.jpg / .png)
+#   │   └── labels/   ← YOLO-format .txt annotation files
+#   ├── valid/
+#   │   ├── images/
+#   │   └── labels/
+#   └── test/
+#       ├── images/
+#       └── labels/
+#
+# YOLO LABEL FORMAT (one row per object in the image):
+#   <class_id> <x_center> <y_center> <width> <height>
+#   All values are normalised to [0, 1] relative to image width/height.
+#   Example:  0 0.512 0.374 0.234 0.189
+#             ^ class 0 = Anthracnose
+
+# Dataset root (relative to project root where train.py / predict are run)
+path: dataset
+
+train: train/images
+val:   valid/images
+test:  test/images
+
+# Number of classes
+nc: 4
+
+# Class names (must match config.py DISEASE_CLASSES in the same order)
+names:
+  0: Anthracnose
+  1: Bacterial_Black_Spot
+  2: Sooty_Mold
+  3: Healthy

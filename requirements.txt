@@ -1,0 +1,47 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# requirements.txt
+# Mango Leaf Disease Detection – Python 3.10+
+#
+# Install all dependencies:
+#     pip install -r requirements.txt
+#
+# For GPU training (CUDA 11.8):
+#     pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#     pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Core deep learning
+ultralytics>=8.0.200      # YOLOv8 training, inference, export
+torch>=2.0.0              # PyTorch (CPU build; swap for CUDA build for GPU)
+torchvision>=0.15.0
+
+# Computer vision
+opencv-python>=4.8.0      # Image I/O, drawing, preprocessing
+Pillow>=10.0.0            # PIL Image handling in Python
+
+# Numerical computing
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Data handling
+pandas>=2.0.0
+PyYAML>=6.0               # data.yaml parsing
+
+# Web application
+streamlit>=1.28.0         # interactive web UI
+
+# Visualisation / plotting
+matplotlib>=3.7.0         # training loss curves
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.66.0              # progress bars during training
+requests>=2.31.0          # model weight downloads
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Development / notebook support (optional – comment out if not needed)
+jupyterlab>=4.0.0
+ipywidgets>=8.0.0
